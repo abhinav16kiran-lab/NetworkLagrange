@@ -74,7 +74,7 @@ int main() {
     std::cout << "=== Results ===" << std::endl;
     std::cout << "  Latitude:  " << best.lat << "°" << std::endl;
     std::cout << "  Longitude: " << best.lon << "°" << std::endl;
-    std::cout << "  Cost:      " << best.cost << " km" << std::endl;
+    std::cout << "  Cost:      " << best.cost << " (weight x km)" << std::endl;
     std::cout << "  Time:      " << duration.count() << " microseconds" << std::endl;
 
     return 0;
